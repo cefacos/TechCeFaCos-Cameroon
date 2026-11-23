@@ -1,0 +1,10 @@
+Third-party software included in this website
+
+This site ships the open-source libraries below. Their licence notices are kept inside the files; this list names them.
+
+• Bootstrap — MIT
+  © The Bootstrap Authors · https://getbootstrap.com/
+• Fuse.js — Apache-2.0
+  © Kiro Risk · https://www.fusejs.io/
+
+Font Awesome Free: icons are licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), fonts SIL OFL 1.1, code MIT.
