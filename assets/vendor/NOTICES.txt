@@ -4,6 +4,8 @@ This site ships the open-source libraries below. Their licence notices are kept 
 
 • Bootstrap — MIT
   © The Bootstrap Authors · https://getbootstrap.com/
+• Bootstrap Icons — MIT
+  © The Bootstrap Authors · https://icons.getbootstrap.com/
 • Fuse.js — Apache-2.0
   © Kiro Risk · https://www.fusejs.io/
 

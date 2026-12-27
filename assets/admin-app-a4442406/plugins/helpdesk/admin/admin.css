@@ -1,0 +1,23 @@
+.sjh-shell{display:grid;grid-template-columns:190px minmax(0,1fr);gap:14px;align-items:start;max-width:1400px;margin:0 auto}
+.sjh-shell>.sjc-folders{border:1px solid #dfe3e8;border-radius:10px;position:sticky;top:0}
+.sjh-pane{min-width:0}
+@media (max-width:760px){.sjh-shell{grid-template-columns:1fr}.sjh-shell>.sjc-folders{position:static}}
+.sjh-ov{position:fixed;inset:0;background:rgba(15,23,42,.45);display:flex;align-items:flex-start;justify-content:center;padding:3vh 12px;overflow:auto;z-index:2100}
+.sjh-dlg{width:min(640px,100%)}.sjh-dlg-wide{width:min(860px,100%)}
+.sjh-tickets{display:grid;grid-template-columns:minmax(260px,380px) minmax(0,1fr);gap:12px;align-items:start}
+.sjh-listpane{min-width:0}
+.sjh-list{display:flex;flex-direction:column;border:1px solid #dfe3e8;border-radius:10px;overflow:hidden;background:#fff;max-height:calc(100vh - 260px);overflow-y:auto}
+.sjh-row{display:flex;flex-direction:column;gap:2px;width:100%;padding:10px 12px;border:0;border-bottom:1px solid #eef0f3;background:#fff;text-align:start;cursor:pointer;border-inline-start:3px solid transparent}
+.sjh-row:hover{background:#f6f8fb}.sjh-row.active{background:#eaf1fe;border-inline-start-color:var(--sjc-accent,#2563eb)}
+.sjh-row-from{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}
+.sjh-detail{background:#fff;border:1px solid #dfe3e8;border-radius:10px;padding:14px;min-width:0}
+.sjh-dhead{display:flex;gap:10px;align-items:center}.sjh-back{display:none}.min-w-0{min-width:0}
+.sjh-thread{display:flex;flex-direction:column;gap:8px;max-height:46vh;overflow-y:auto;padding:8px;background:#f6f7f9;border-radius:8px}
+.sjh-msg{display:flex;flex-direction:column;max-width:85%}.sjh-customer{align-self:flex-start}.sjh-agent{align-self:flex-end;align-items:flex-end}
+.sjh-bubble{padding:8px 12px;border-radius:12px;background:#fff;border:1px solid #e3e6ea;white-space:pre-wrap;overflow-wrap:anywhere}
+.sjh-agent .sjh-bubble{background:var(--sjc-accent,#2563eb);color:#fff;border-color:transparent}
+.sjh-transcript{white-space:pre-wrap;background:#fff;border:1px solid #e3e6ea;border-radius:8px;padding:10px;margin:0}
+.sjh-note{background:#fff8d6;border:1px solid #f1e3a0;border-radius:8px;padding:8px 10px;margin-bottom:6px}
+.sjh-timeline li{padding:3px 0}
+.sjh-crow{cursor:pointer}
+@media (max-width:900px){.sjh-tickets{grid-template-columns:1fr}.sjh-tickets .sjh-detail{display:none}.sjh-tickets.has-detail .sjh-detail{display:block}.sjh-tickets.has-detail .sjh-listpane{display:none}.sjh-back{display:inline-block}}

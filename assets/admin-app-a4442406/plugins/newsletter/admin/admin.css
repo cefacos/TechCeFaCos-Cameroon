@@ -1,0 +1,14 @@
+.sjn-admin-modal{position:fixed;inset:0;z-index:2000;background:#f6f7f9;display:flex;flex-direction:column}
+.sjn-admin-bar{flex:none;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 16px;background:#fff;border-bottom:1px solid #dee2e6}
+.sjn-admin-body{flex:1;overflow:auto;padding:16px 0 40px}
+.sjn-admin .nav-link{cursor:pointer}
+.sjn-ov{position:fixed;inset:0;background:rgba(15,23,42,.45);display:flex;align-items:flex-start;justify-content:center;padding:3vh 12px;overflow:auto;z-index:2100}
+.sjn-dlg{width:min(640px,100%)}
+.sjn-dlg-wide{width:min(1180px,100%)}
+.sjn-editor{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.9rem}
+.sjn-preview{width:100%;height:520px;border:1px solid #dee2e6;border-radius:8px;background:#f3f4f6}
+@media (max-width:991px){.sjn-preview{height:380px}}
+.sjn-shell{display:grid;grid-template-columns:200px minmax(0,1fr);gap:14px;align-items:start;max-width:1300px;margin:0 auto}
+.sjn-shell>.sjc-folders{border:1px solid #dfe3e8;border-radius:10px;position:sticky;top:0}
+.sjn-pane{min-width:0}
+@media (max-width:760px){.sjn-shell{grid-template-columns:1fr}.sjn-shell>.sjc-folders{position:static}}

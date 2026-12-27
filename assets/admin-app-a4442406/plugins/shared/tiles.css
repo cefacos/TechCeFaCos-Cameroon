@@ -1,0 +1,19 @@
+/* The one stat card style of the plugin admins (tiles.js, TABLES.md). Four cards: one row when there is room, else two by two. */
+.sjs-box{container-type:inline-size;margin-bottom:18px}
+.sjs-tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+@container (min-width:700px){.sjs-tiles{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.sjs-tile{--tone:#64748b;display:flex;align-items:flex-start;gap:11px;min-width:0;padding:11px 12px;border-radius:14px;background:color-mix(in srgb,var(--tone) 8%,#fff);border:1px solid color-mix(in srgb,var(--tone) 18%,#fff);
+  transition:transform .16s ease,box-shadow .16s ease,background-color .16s ease,border-color .16s ease;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.sjs-tile>i{flex:none;display:inline-flex;align-items:center;justify-content:center;width:38px;height:38px;border-radius:11px;font-size:1.1rem;color:var(--tone);background:color-mix(in srgb,var(--tone) 16%,#fff);transition:transform .16s ease,background-color .16s ease,color .16s ease}
+.sjs-tile:hover{transform:translateY(-2px);background:color-mix(in srgb,var(--tone) 13%,#fff);border-color:color-mix(in srgb,var(--tone) 40%,#fff);box-shadow:0 8px 18px color-mix(in srgb,var(--tone) 18%,transparent)}
+.sjs-tile:hover>i{background:var(--tone);color:#fff;transform:scale(1.06)}
+.sjs-text{min-width:0}
+.sjs-value{font-size:1.35rem;font-weight:700;line-height:1.25;color:color-mix(in srgb,var(--tone) 55%,#0f172a);overflow-wrap:anywhere;text-align:start}
+.sjs-label{font-size:.82rem;font-weight:600;line-height:1.3;color:color-mix(in srgb,var(--tone) 40%,#1e293b)}
+.sjs-detail{font-size:.75rem;line-height:1.35;color:#5b6472}
+.sjs-t-blue{--tone:#2563eb}.sjs-t-violet{--tone:#7c3aed}.sjs-t-teal{--tone:#0d9488}.sjs-t-green{--tone:#16a34a}.sjs-t-amber{--tone:#d97706}.sjs-t-red{--tone:#dc2626}.sjs-t-slate{--tone:#64748b}
+.sjs-pick{cursor:pointer;user-select:none}
+.sjs-pick:focus-visible{outline:2px solid var(--tone);outline-offset:2px}
+.sjs-pick[aria-pressed="true"]{background:color-mix(in srgb,var(--tone) 15%,#fff);border-color:var(--tone);box-shadow:inset 0 0 0 1px var(--tone)}
+.sjs-pick[aria-pressed="true"]>i{background:var(--tone);color:#fff}
+@media (prefers-reduced-motion:reduce){.sjs-tile,.sjs-tile>i{transition:none}.sjs-tile:hover,.sjs-tile:hover>i{transform:none}}

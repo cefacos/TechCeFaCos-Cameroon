@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.gstatic.com https://apis.google.com https://accounts.google.com https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://script.google.com https://script.googleusercontent.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self' data:; media-src 'self' data: https:; connect-src 'self' https://www.gstatic.com https://apis.google.com https://accounts.google.com https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://script.google.com https://script.googleusercontent.com; frame-src 'self' https:; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'self' https://www.techcefacos.org; form-action 'self' https://formspree.io https:">
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="generator" content="Sitastic">
@@ -51,6 +52,7 @@
   .navbar .navbar-nav .nav-link, .navbar .btn, .navbar .navbar-brand { white-space: nowrap; } .navbar .navbar-brand { flex-shrink: 0; } @media (min-width: 992px) and (max-width: 1199.98px) { .navbar-expand-lg .navbar-nav .nav-link { padding-inline: .5rem; } } @media (min-width: 576px) and (max-width: 991.98px) { .navbar-expand-sm, .navbar-expand-sm > .container, .navbar-expand-sm > .container-fluid { flex-wrap: wrap; } .navbar-expand-sm .navbar-nav { flex-wrap: wrap; } }
   .navbar-brand { min-width: 0; } @media (max-width: 575.98px) { .navbar-brand { flex: 1 1 0; white-space: normal; overflow-wrap: anywhere; } .navbar-toggler { flex-shrink: 0; } }
   .sj-hdr-sticky { position: sticky; top: 0; z-index: 1050; }
+  @media (min-width: 768px) { .d-none.d-md-block.d-flex { display: flex !important; } .d-none.d-md-block.d-grid { display: grid !important; } }
   #sj-page-content > .sj-fullbleed > .row { padding-left: max(1.5rem, calc((100% - 1140px) / 2)); padding-right: max(1.5rem, calc((100% - 1140px) / 2)); }   /* no !important: spacing the user gives the section wins */
 /* the browser's own defaults, as the old page had them */
 h1,h2,h3,h4,h5,h6{font-weight:bold;line-height:normal}h1{font-size:2em;margin:.67em 0}h2{font-size:1.5em;margin:.83em 0}h3{font-size:1.17em;margin:1em 0}h4{font-size:1em;margin:1.33em 0}h5{font-size:.83em;margin:1.67em 0}h6{font-size:.67em;margin:2.33em 0}p,blockquote,dl,pre{margin:1em 0}ul,ol{margin:1em 0;padding:0 0 0 40px}ul ul,ul ol,ol ul,ol ol{margin:0}figure{margin:1em 40px}img{vertical-align:baseline}table{border-collapse:separate}small{font-size:smaller}a{color:LinkText}body{font-family:revert;font-size:revert;font-weight:revert;line-height:revert;color:revert;background-color:revert}.card{all:revert}:root {
@@ -125,15 +127,19 @@ width:100%;
 height:200px;
 border-radius:8px;
 }
-:root{--tc-primary:#6366f1;--bs-primary:#6366f1;--tc-btn-text:#ffffff;--bs-primary-rgb:99,102,241;--tc-body-bg:#ffffff;--tc-body-text:#1e293b;--tc-heading-text:#1e293b;--tc-muted:#64748b;--tc-border:#e2e8f0;--bs-border-color:#e2e8f0;--tc-nav-bg:#f8fafc;--tc-nav-text:#0f172a;--tc-menu-item-bg:#f1f5f9;--tc-footer-bg:#0f172a;--tc-footer-text:#ffffff;}
+:root{--tc-primary:#6366f1;--bs-primary:#6366f1;--tc-btn-text:#000000;--bs-primary-rgb:99,102,241;--tc-body-bg:#ffffff;--tc-body-text:#1e293b;--tc-heading-text:#1e293b;--tc-muted:#64748b;--tc-border:#e2e8f0;--bs-border-color:#e2e8f0;--tc-nav-bg:#f8fafc;--tc-nav-text:#0f172a;--tc-menu-item-bg:#f1f5f9;--tc-footer-bg:#0f172a;--tc-footer-text:#ffffff;}
 #sj-page-content{--tpP:#5456cc;--tpP-bright:#8e91f5;--tpA:#f8fafc;--tpB:#e2e8f0;--tpD:#1e293b;--tpDbg:#1e293b;--tpP-on:#ffffff;--tpB-on:#111827;--tpD-on:#ffffff;--tpCard:#ffffff;--tpCard-on:#111827;--tpAlt:#f8fafc;--tpMuted:#64748b;--tpBorder:#e2e8f0;--tpB2:#f8fafc;--tpB2-on:#111827;--tpMuted-inv:rgba(255,255,255,.65);}
 .sj-art{background:#fff!important;color:#111827!important;}
 .sj-art .text-muted{color:#6b7280!important;}
 body{background-color:var(--tc-body-bg);color:var(--tc-body-text);}
-h1,h2,h3,h4,h5,h6{color:var(--tc-heading-text);}
-a:not(.btn){color:var(--tc-primary);}
-.btn-primary{--bs-btn-bg:var(--tc-primary);--bs-btn-border-color:var(--tc-primary);--bs-btn-color:#ffffff;--bs-btn-hover-bg:var(--tc-primary);--bs-btn-hover-color:#ffffff;--bs-btn-active-color:#ffffff;}.btn-outline-primary{--bs-btn-color:var(--tc-primary);--bs-btn-border-color:var(--tc-primary);}
+h1:not(.dropdown-header),h2:not(.dropdown-header),h3:not(.dropdown-header),h4:not(.dropdown-header),h5:not(.dropdown-header),h6:not(.dropdown-header){color:var(--tc-heading-text);}
+.sjb-preview :is(h1,h2,h3,h4,h5,h6):not(.dropdown-header){color:inherit;}
+[data-bs-theme="dark"] :is(h1,h2,h3,h4,h5,h6){color:var(--bs-heading-color);}
+a:not(.btn):not(.nav-link.active){color:var(--tc-primary);}
+.btn-primary{--bs-btn-bg:var(--tc-primary);--bs-btn-border-color:var(--tc-primary);--bs-btn-color:#000000;--bs-btn-hover-bg:var(--tc-primary);--bs-btn-hover-color:#000000;--bs-btn-active-color:#000000;}.btn-outline-primary{--bs-btn-color:var(--tc-primary);--bs-btn-border-color:var(--tc-primary);}
 .text-muted:not([style^="color"]):not([style*=" color"]):not([style*=";color"]),.text-secondary:not([style^="color"]):not([style*=" color"]):not([style*=";color"]){color:var(--tc-muted)!important;}
+[data-bs-theme="dark"] .text-muted:not([style^="color"]):not([style*=" color"]):not([style*=";color"]),[data-bs-theme="dark"] .text-secondary:not([style^="color"]):not([style*=" color"]):not([style*=";color"]){color:var(--bs-secondary-color)!important;}
+.toast-header[class*="text-bg-"] .text-muted:not([style^="color"]):not([style*=" color"]):not([style*=";color"]){color:inherit!important;opacity:.8;}
 hr{border-color:var(--tc-border);}
 header:not([style*="background"]):not([data-own~="bg"]),nav.navbar:not([style*="background"]):not([data-own~="bg"]){background-color:var(--tc-nav-bg)!important;}
 header:not([style^="color"]):not([style*=" color"]):not([style*=";color"]):not([data-own~="color"]),nav.navbar:not([style^="color"]):not([style*=" color"]):not([style*=";color"]):not([data-own~="color"]){color:var(--tc-nav-text)!important;}
@@ -143,7 +149,7 @@ nav.navbar:is([style^="color"],[style*=" color"],[style*=";color"],[data-own~="c
 nav.navbar:not([style*="--lk-hbg:"]) .nav-link:not([style*="background"]):not([data-own~="bg"]):hover,nav.navbar:not([style*="--lk-abg:"]) .nav-link:not([style*="background"]):not([data-own~="bg"]).active{background-color:var(--tc-menu-item-bg)!important;border-radius:.375rem;}
 footer:not([style*="background"]):not([data-own~="bg"]){background-color:var(--tc-footer-bg)!important;color:var(--tc-footer-text);}
 footer a:not(.btn):not([style^="color"]):not([style*=" color"]):not([style*=";color"]):not([data-own~="color"]){color:var(--tc-footer-text)!important;}
-.accordion{--bs-accordion-bg:var(--tpCard,#ffffff);--bs-accordion-color:var(--tpD,#1b2a4a);--bs-accordion-border-color:var(--tpBorder,#dde6f5);--bs-accordion-btn-bg:var(--tpCard,#ffffff);--bs-accordion-btn-color:var(--tpD,#1b2a4a);--bs-accordion-active-bg:color-mix(in srgb,var(--tpP,#2563eb) 6%,var(--tc-body-bg,#ffffff));--bs-accordion-active-color:var(--tpP,#2563eb);--bs-accordion-btn-focus-box-shadow:none}.table{--bs-table-bg:transparent;--bs-table-color:var(--tpD,#1b2a4a);--bs-table-border-color:var(--tpBorder,#dde6f5);--bs-table-hover-bg:color-mix(in srgb,var(--tpP,#2563eb) 6%,var(--tc-body-bg,#ffffff));--bs-table-hover-color:var(--tpD,#1b2a4a);--bs-table-striped-bg:color-mix(in srgb,var(--tpP,#2563eb) 6%,var(--tc-body-bg,#ffffff));--bs-table-striped-color:var(--tpD,#1b2a4a)}.table thead th{color:var(--tpD,#1b2a4a)}.table thead th:not([data-own~="bg"]):not([style*="background"]){background:color-mix(in srgb,var(--tpP,#2563eb) 6%,var(--tc-body-bg,#ffffff))!important}[dir="rtl"] *{letter-spacing:normal!important}[dir="rtl"] body{line-height:1.8}[dir="rtl"] h1,[dir="rtl"] h2,[dir="rtl"] h3,[dir="rtl"] h4{line-height:1.45}[dir="rtl"] .text-uppercase,[dir="rtl"] .ch-fhead{text-transform:none!important}
+.accordion{--bs-accordion-bg:var(--tpCard,#ffffff);--bs-accordion-color:var(--tpD,#1b2a4a);--bs-accordion-border-color:var(--tpBorder,#dde6f5);--bs-accordion-btn-bg:var(--tpCard,#ffffff);--bs-accordion-btn-color:var(--tpD,#1b2a4a);--bs-accordion-active-bg:color-mix(in srgb,var(--tpP,#2563eb) 6%,var(--tc-body-bg,#ffffff));--bs-accordion-active-color:var(--tpP,#2563eb);--bs-accordion-btn-focus-box-shadow:none}.table:not(.table-primary):not(.table-secondary):not(.table-success):not(.table-danger):not(.table-warning):not(.table-info):not(.table-light):not(.table-dark){--bs-table-bg:transparent;--bs-table-color:var(--tpD,#1b2a4a);--bs-table-border-color:var(--tpBorder,#dde6f5);--bs-table-hover-bg:color-mix(in srgb,var(--tpP,#2563eb) 6%,var(--tc-body-bg,#ffffff));--bs-table-hover-color:var(--tpD,#1b2a4a);--bs-table-striped-bg:color-mix(in srgb,var(--tpP,#2563eb) 6%,var(--tc-body-bg,#ffffff));--bs-table-striped-color:var(--tpD,#1b2a4a)}.table{--bs-table-border-color:var(--tpBorder,#dde6f5)}.table thead:not(.table-primary):not(.table-secondary):not(.table-success):not(.table-danger):not(.table-warning):not(.table-info):not(.table-light):not(.table-dark) th{color:var(--tpD,#1b2a4a)}.table thead:not(.table-primary):not(.table-secondary):not(.table-success):not(.table-danger):not(.table-warning):not(.table-info):not(.table-light):not(.table-dark) th:not([data-own~="bg"]):not([style*="background"]){background:color-mix(in srgb,var(--tpP,#2563eb) 6%,var(--tc-body-bg,#ffffff))!important}.btn-group-vertical>.btn{white-space:nowrap}.toast-header[class*="text-bg-"] .text-muted:not([style^="color"]):not([style*=" color"]):not([style*=";color"]){color:inherit!important;opacity:.8}[dir="rtl"] *{letter-spacing:normal!important}[dir="rtl"] body{line-height:1.8}[dir="rtl"] h1,[dir="rtl"] h2,[dir="rtl"] h3,[dir="rtl"] h4{line-height:1.45}[dir="rtl"] .text-uppercase,[dir="rtl"] .ch-fhead{text-transform:none!important}
 nav.navbar:is([style*="--lk-c:"],[style*="--lk-hc:"],[style*="--lk-ac:"]) .nav-link:not([style^="color"]):not([style*=" color"]):not([style*=";color"]):not([data-own~="color"]){color:var(--lk-c,var(--tc-nav-text,var(--bs-navbar-color)));}
 nav.navbar[style*="--lk-hc:"] .nav-link:not([style^="color"]):not([style*=" color"]):not([style*=";color"]):not([data-own~="color"]):is(:hover,:focus-visible){color:var(--lk-hc);}
 nav.navbar[style*="--lk-ac:"] .nav-link:not([style^="color"]):not([style*=" color"]):not([style*=";color"]):not([data-own~="color"]):is(.active,[aria-current="page"]){color:var(--lk-ac);}
@@ -157,7 +163,7 @@ nav.navbar[style*="--lk-py:"] .nav-link{padding:var(--lk-py) var(--lk-px);}
 nav.navbar[style*="--lk-r:"] .nav-link{border-radius:var(--lk-r);}
 nav.navbar[style*="--lk-gap:"] .navbar-nav{gap:var(--lk-gap);}
 [id]{scroll-margin-top:calc(var(--sj-hdr,0px) + 16px)}a[data-sj-spy].active{font-weight:600;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.4em}</style>
-  <style>@media (prefers-reduced-motion: reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;animation-delay:0s!important;transition-duration:.01ms!important;scroll-behavior:auto!important}.tpl-fade{opacity:1!important;transform:none!important}}</style>
+  <style>@media (prefers-reduced-motion: reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;animation-delay:0s!important;transition-duration:.01ms!important;scroll-behavior:auto!important}.tpl-fade{opacity:1!important;transform:none!important}}</style><noscript><style>.tpl-fade{opacity:1!important;transform:none!important}</style></noscript>
   <link rel="manifest" href="./site.webmanifest">
   <meta name="theme-color" content="#111827">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
@@ -166,18 +172,18 @@ nav.navbar[style*="--lk-gap:"] .navbar-nav{gap:var(--lk-gap);}
 <div class="container-fluid p-0 sj-hdr-sticky sj-fullbleed">
   <div class="row g-0" data-theme-zone="header">
     <div class="col-12 p-0">
-      <nav class="navbar navbar-expand-md navbar-dark p-0 text-white fw-semibold" data-own="bg color" style="background-color: #003366;">
+      <nav data-hb="nav" class="navbar navbar-expand-md bg-dark navbar-dark p-0">
         <div class="w-100">
-          <div class="sj-row sj-row-main d-none d-md-block py-2 text-white">
+          <div data-hb="row-main" class="sj-row sj-row-main d-none d-md-block py-2 text-white">
             <div class="container">
               <div class="row g-3 align-items-center">
                 <div class="sj-col col-4 d-flex flex-wrap align-items-center gap-3 justify-content-start">
-                  <a class="navbar-brand fw-bold d-flex align-items-center gap-2 me-0" href="./">
+                  <a data-hb="logo" class="navbar-brand fw-bold d-flex align-items-center gap-2 me-0" href="./">
                     TechCeFaCos Cameroon
                   </a>
                 </div>
                 <div class="sj-col col-8 d-flex flex-wrap align-items-center gap-3 justify-content-end">
-                  <ul class="navbar-nav flex-row flex-wrap align-items-center gap-1"><li class="nav-item"><a class="nav-link" href="index.html">Home</a></li><li class="nav-item"><a class="nav-link" href="index.html#foundation">Foundation</a></li><li class="nav-item"><a class="nav-link" href="index.html#who-we-are">Who We Are</a></li><li class="nav-item"><a class="nav-link" href="index.html#what-we-do">What We Do</a></li><li class="nav-item"><a class="nav-link" href="index.html#impact">Causes</a></li><li class="nav-item"><a class="nav-link" href="index.html#gallery">Gallery</a></li><li class="nav-item"><a class="nav-link" href="index.html#get-involved">Get Involved</a></li><li class="nav-item"><a class="nav-link" href="index.html#contact">Contact</a></li></ul>
+                  <ul data-hb="menu" class="navbar-nav flex-row flex-wrap align-items-center gap-1"><li class="nav-item"><a class="nav-link" href="index.html">Home</a></li><li class="nav-item"><a class="nav-link" href="index.html#foundation">Foundation</a></li><li class="nav-item"><a class="nav-link" href="index.html#who-we-are">Who We Are</a></li><li class="nav-item"><a class="nav-link" href="index.html#what-we-do">What We Do</a></li><li class="nav-item"><a class="nav-link" href="index.html#impact">Causes</a></li><li class="nav-item"><a class="nav-link" href="index.html#gallery">Gallery</a></li><li class="nav-item"><a class="nav-link" href="index.html#get-involved">Get Involved</a></li><li class="nav-item"><a class="nav-link" href="index.html#contact">Contact</a></li></ul>
                 </div>
               </div>
             </div>
@@ -221,13 +227,10 @@ nav.navbar[style*="--lk-gap:"] .navbar-nav{gap:var(--lk-gap);}
             <br>
           </font>
         </b>
-        <font size="+2">
-          Upcoming:
-        </font>
+        <font size="+2">Upcoming:</font>
         <b>
           <font size="+2">
-            Global Empowerment and Inclusion Summit 2026
-          </font>
+            Global Empowerment and Inclusion Summit 2026</font>
         </b>
       </p>
     </div>
@@ -235,36 +238,24 @@ nav.navbar[style*="--lk-gap:"] .navbar-nav{gap:var(--lk-gap);}
       <p class="m-0">
         From Voices to Vision:
         <br>
-        <font face="Bradley Hand ITC">
-          Health, Justice, Innovation &amp; Inclusion in Action
-        </font>
+        <font face="Bradley Hand ITC">Health, Justice, Innovation &amp; Inclusion in Action</font>
         <br>
-        <font size="+1">
-          Date: 21st May 2026 | Location: Palais des Nations, Geneva
-        </font>
+        <font size="+1">Date: 21st May 2026 | Location: Palais des Nations, Geneva</font>
       </p>
     </div>
     <div style="width:100%;max-width:824px">
       <p class="m-0">
-        <i>
-          Downloads of the GEI 25 Summit
+        <i>Downloads of the GEI 25 Summit
         </i>
         <i>
-          <a href="https://digitallibrary.un.org/record/4094558?v=pdf">
-            UN-circulated statement and policy
-          </a>
+          <a href="https://digitallibrary.un.org/record/4094558?v=pdf">UN-circulated statement and policy</a>
         </i>
         <i>
-          briefs for the seventieth session of the Commission on the Status of Women - CSW70
-        </i>
+          briefs for the seventieth session of the Commission on the Status of Women - CSW70</i>
         <br>
-        <a href="geisummit.html">
-          GEI Summit
-        </a>
+        <a href="geisummit.html">GEI Summit</a>
         Info | Join
-        <a href="https://indico.un.org/event/1022106/">
-          GEI Summit
-        </a>
+        <a href="https://indico.un.org/event/1022106/">GEI Summit</a>
         2026
       </p>
     </div>
@@ -297,11 +288,7 @@ nav.navbar[style*="--lk-gap:"] .navbar-nav{gap:var(--lk-gap);}
         </h3>
         <div align="justify">
           <p class="m-0">
-            “
-            <i>
-              To bridge the opportunity gap for marginalized communities through ICT training and entrepreneurial support, connecting grassroots innovation to global platforms for lasting economic independence
-            </i>
-            .”
+            “<i>To bridge the opportunity gap for marginalized communities through ICT training and entrepreneurial support, connecting grassroots innovation to global platforms for lasting economic independence</i>.”
           </p>
         </div>
       </div>
@@ -317,27 +304,22 @@ nav.navbar[style*="--lk-gap:"] .navbar-nav{gap:var(--lk-gap);}
         <div style="display:grid;grid-template-columns:auto minmax(0,max-content);gap:15px;width:100%;max-width:1036px">
           <div style="text-align:justify">
             <p class="m-0">
-              <i>
-                Welcome to TechCeFaCos,
-              </i>
+              <i>Welcome to TechCeFaCos,</i>
               <i>
                 <br>
               </i>
               <i>
-                At TechCeFaCos, we believe that talent is universal, but opportunity is not. We founded this organization on a simple yet powerful conviction: that the digital and creative tools of the 21st century shouldn't be a privilege, they should be an engine for independence.
-              </i>
+                At TechCeFaCos, we believe that talent is universal, but opportunity is not. We founded this organization on a simple yet powerful conviction: that the digital and creative tools of the 21st century shouldn't be a privilege, they should be an engine for independence.</i>
               <i>
                 <br>
               </i>
               <i>
-                For too long, the narrative for marginalized communities has been centered on "aid." We are here to change that narrative to "empowerment." By equipping our youth and women with ICT training, entrepreneurial skills, and global connections, we aren't just teaching people how to navigate a digital world-we are showing them how to build it.
-              </i>
+                For too long, the narrative for marginalized communities has been centered on "aid." We are here to change that narrative to "empowerment." By equipping our youth and women with ICT training, entrepreneurial skills, and global connections, we aren't just teaching people how to navigate a digital world-we are showing them how to build it.</i>
               <i>
                 <br>
               </i>
               <i>
-                Our goal is to turn every spark of creativity into a sustainable career and every local innovation into a global solution. Whether you are a student, a partner, or a supporter, you are joining a movement that moves beyond dependency toward a future of self-reliance and inclusive growth.
-              </i>
+                Our goal is to turn every spark of creativity into a sustainable career and every local innovation into a global solution. Whether you are a student, a partner, or a supporter, you are joining a movement that moves beyond dependency toward a future of self-reliance and inclusive growth.</i>
               <i>
                 <br>
               </i>
@@ -345,13 +327,10 @@ nav.navbar[style*="--lk-gap:"] .navbar-nav{gap:var(--lk-gap);}
                 Thank you for being part of this journey. Let’s build the future, together.
                 <br>
               </i>
-              <strong>
-                Emmanuel F. SEVIDZEM,
+              <strong>Emmanuel F. SEVIDZEM,
                 <br>
               </strong>
-              <i>
-                Global Executive Officer
-              </i>
+              <i>Global Executive Officer</i>
             </p>
           </div>
           <div>
@@ -420,90 +399,44 @@ nav.navbar[style*="--lk-gap:"] .navbar-nav{gap:var(--lk-gap);}
             <br>
             <b>
               <br>
-              Global Executive Leadership
-            </b>
+              Global Executive Leadership</b>
           </p>
           <ul style="margin:0 0 0 0;padding:0 0 0 0">
             <li>
-              <b>
-                Emmanuel F. Sevidzem
-              </b>
-              ,
-              <i>
-                Co-Founder &amp; Global Executive Officer
-              </i>
+              <b>Emmanuel F. Sevidzem</b>,
+              <i>Co-Founder &amp; Global Executive Officer</i>
             </li>
             <li>
-              <b>
-                Mfikela Jean Samuel
-              </b>
-              ,
-              <i>
-                Vice President &amp; Co-Founder
-              </i>
+              <b>Mfikela Jean Samuel</b>,
+              <i>Vice President &amp; Co-Founder</i>
             </li>
             <li>
-              <b>
-                Emilienne A. Tebit
-              </b>
-              ,
-              <i>
-                Secretary
-              </i>
+              <b>Emilienne A. Tebit</b>,
+              <i>Secretary</i>
             </li>
             <li>
-              <b>
-                Wongeh Marieclaire
-              </b>
-              ,
-              <i>
-                Treasurer
-              </i>
+              <b>Wongeh Marieclaire</b>,
+              <i>Treasurer</i>
             </li>
             <li>
-              <b>
-                Rosette Limnyuy
-              </b>
-              ,
-              <i>
-                Financial Secretary
-              </i>
+              <b>Rosette Limnyuy</b>,
+              <i>Financial Secretary</i>
             </li>
             <li>
-              <b>
-                Kiven S. Paul
-              </b>
-              ,
-              <i>
-                Public Relations Officer
-              </i>
+              <b>Kiven S. Paul</b>,
+              <i>Public Relations Officer</i>
             </li>
             <li>
-              <b>
-                Esther Tatah
-              </b>
-              ,
-              <i>
-                Project Officer
-              </i>
+              <b>Esther Tatah</b>,
+              <i>Project Officer</i>
             </li>
             <li>
-              <b>
-                Solomon Emmanuel
-              </b>
-              ,
-              <i>
-                Nigeria Representative
-              </i>
+              <b>Solomon Emmanuel</b>,
+              <i>Nigeria Representative</i>
             </li>
             <li>
-              <b>
-                Mark John Davies
-              </b>
-              ,
-              <i>
-                United Kingdom Representative
-              </i>
+              <b>Mark John Davies</b>,
+              <i>United Kingdom Representative</i>
             </li>
           </ul>
           <br>
@@ -548,44 +481,32 @@ nav.navbar[style*="--lk-gap:"] .navbar-nav{gap:var(--lk-gap);}
           </p>
         </div>
         <p class="m-0">
-          <b>
-            Key Interventions:
-          </b>
+          <b>Key Interventions:</b>
         </p>
         <ul style="margin:0 0 0 0;padding:0 0 0 0">
           <li>
             <i>
-              <font size="-1">
-                Digital literacy and ICT certification training
-              </font>
+              <font size="-1">Digital literacy and ICT certification training</font>
             </i>
           </li>
           <li>
             <i>
-              <font size="-1">
-                Computer programming and digital tools training
-              </font>
+              <font size="-1">Computer programming and digital tools training</font>
             </i>
           </li>
           <li>
             <i>
-              <font size="-1">
-                IT support and digital service skills development
-              </font>
+              <font size="-1">IT support and digital service skills development</font>
             </i>
           </li>
           <li>
             <i>
-              <font size="-1">
-                E-learning and digital resource access
-              </font>
+              <font size="-1">E-learning and digital resource access</font>
             </i>
           </li>
           <li>
             <i>
-              <font size="-1">
-                Digital inclusion initiatives for marginalized communities.
-              </font>
+              <font size="-1">Digital inclusion initiatives for marginalized communities.</font>
             </i>
           </li>
         </ul>
@@ -603,44 +524,32 @@ nav.navbar[style*="--lk-gap:"] .navbar-nav{gap:var(--lk-gap);}
           </p>
         </div>
         <p class="m-0">
-          <b>
-            Key Interventions:
-          </b>
+          <b>Key Interventions:</b>
         </p>
         <ul style="margin:0 0 0 0;padding:0 0 0 0">
           <li>
             <i>
-              <font size="-1">
-                Fine arts and creative skills training
-              </font>
+              <font size="-1">Fine arts and creative skills training</font>
             </i>
           </li>
           <li>
             <i>
-              <font size="-1">
-                Cultural and artistic innovation programs
-              </font>
+              <font size="-1">Cultural and artistic innovation programs</font>
             </i>
           </li>
           <li>
             <i>
-              <font size="-1">
-                Creative entrepreneurship development
-              </font>
+              <font size="-1">Creative entrepreneurship development</font>
             </i>
           </li>
           <li>
             <i>
-              <font size="-1">
-                Digital arts, design, and multimedia training
-              </font>
+              <font size="-1">Digital arts, design, and multimedia training</font>
             </i>
           </li>
           <li>
             <i>
-              <font size="-1">
-                Creative exhibitions and talent showcases
-              </font>
+              <font size="-1">Creative exhibitions and talent showcases</font>
             </i>
           </li>
         </ul>
@@ -661,44 +570,32 @@ nav.navbar[style*="--lk-gap:"] .navbar-nav{gap:var(--lk-gap);}
           </p>
         </div>
         <p class="m-0">
-          <b>
-            Key Interventions:
-          </b>
+          <b>Key Interventions:</b>
         </p>
         <ul style="margin:0 0 0 0;padding:0 0 0 0">
           <li>
             <i>
-              <font size="-1">
-                Skills development and vocational training
-              </font>
+              <font size="-1">Skills development and vocational training</font>
             </i>
           </li>
           <li>
             <i>
-              <font size="-1">
-                Entrepreneurship and business development support
-              </font>
+              <font size="-1">Entrepreneurship and business development support</font>
             </i>
           </li>
           <li>
             <i>
-              <font size="-1">
-                Leadership and mentorship programs
-              </font>
+              <font size="-1">Leadership and mentorship programs</font>
             </i>
           </li>
           <li>
             <i>
-              <font size="-1">
-                Certification and career development pathways
-              </font>
+              <font size="-1">Certification and career development pathways</font>
             </i>
           </li>
           <li>
             <i>
-              <font size="-1">
-                Digital empowerment initiatives for women and girls.
-              </font>
+              <font size="-1">Digital empowerment initiatives for women and girls.</font>
             </i>
           </li>
         </ul>
@@ -716,43 +613,32 @@ nav.navbar[style*="--lk-gap:"] .navbar-nav{gap:var(--lk-gap);}
           </p>
         </div>
         <p class="m-0">
-          <b>
-            Key Interventions:
-          </b>
+          <b>Key Interventions:</b>
         </p>
         <ul style="margin:0 0 0 0;padding:0 0 0 0">
           <li>
             <font size="-1">
-              <i>
-                Community enterprise incubation
-              </i>
+              <i>Community enterprise incubation</i>
             </font>
           </li>
           <li>
             <font size="-1">
-              <i>
-                Cooperative and microenterprise development
-              </i>
+              <i>Cooperative and microenterprise development</i>
             </font>
           </li>
           <li>
             <font size="-1">
-              <i>
-                Local economic empowerment initiatives
-              </i>
+              <i>Local economic empowerment initiatives</i>
             </font>
           </li>
           <li>
             <font size="-1">
-              <i>
-                Community innovation hubs and resource centers
-              </i>
+              <i>Community innovation hubs and resource centers</i>
             </font>
           </li>
           <li>
             <font size="-1">
-              <i>
-                Social enterprise capacity-building programs
+              <i>Social enterprise capacity-building programs
               </i>
             </font>
           </li>
@@ -773,44 +659,32 @@ nav.navbar[style*="--lk-gap:"] .navbar-nav{gap:var(--lk-gap);}
           </p>
         </div>
         <p class="m-0">
-          <b>
-            Key Interventions:
-          </b>
+          <b>Key Interventions:</b>
         </p>
         <ul style="margin:0 0 0 0;padding:0 0 0 0">
           <li>
             <i>
-              <font size="-1">
-                International conferences and summits
-              </font>
+              <font size="-1">International conferences and summits</font>
             </i>
           </li>
           <li>
             <i>
-              <font size="-1">
-                Global dialogue and policy engagement
-              </font>
+              <font size="-1">Global dialogue and policy engagement</font>
             </i>
           </li>
           <li>
             <i>
-              <font size="-1">
-                Advocacy for digital inclusion and creative empowerment
-              </font>
+              <font size="-1">Advocacy for digital inclusion and creative empowerment</font>
             </i>
           </li>
           <li>
             <i>
-              <font size="-1">
-                Cross-sector collaboration and partnership building
-              </font>
+              <font size="-1">Cross-sector collaboration and partnership building</font>
             </i>
           </li>
           <li>
             <font size="-1">
-              <i>
-                Youth and innovation forums
-              </i>
+              <i>Youth and innovation forums</i>
             </font>
           </li>
         </ul>
@@ -828,43 +702,32 @@ nav.navbar[style*="--lk-gap:"] .navbar-nav{gap:var(--lk-gap);}
           </p>
         </div>
         <p class="m-0">
-          <b>
-            Key Interventions:
-          </b>
+          <b>Key Interventions:</b>
         </p>
         <ul style="margin:0 0 0 0;padding:0 0 0 0">
           <li>
             <font size="-1">
-              <i>
-                Research on digital inclusion and creative economy
-              </i>
+              <i>Research on digital inclusion and creative economy</i>
             </font>
           </li>
           <li>
             <font size="-1">
-              <i>
-                Innovation labs and collaborative learning spaces
-              </i>
+              <i>Innovation labs and collaborative learning spaces</i>
             </font>
           </li>
           <li>
             <font size="-1">
-              <i>
-                Knowledge-sharing platforms and publications
-              </i>
+              <i>Knowledge-sharing platforms and publications</i>
             </font>
           </li>
           <li>
             <font size="-1">
-              <i>
-                Policy dialogue and development research
-              </i>
+              <i>Policy dialogue and development research</i>
             </font>
           </li>
           <li>
             <font size="-1">
-              <i>
-                Multi-stakeholder partnerships and global learning networks
+              <i>Multi-stakeholder partnerships and global learning networks
               </i>
             </font>
           </li>
@@ -888,9 +751,7 @@ nav.navbar[style*="--lk-gap:"] .navbar-nav{gap:var(--lk-gap);}
     <div>
       <div>
         <h3 style="margin:0 0 15px 0;color:var(--primary)">
-          <font color="#ffffff">
-            Cameroon (HQ)
-          </font>
+          <font color="#ffffff">Cameroon (HQ)</font>
         </h3>
         <div align="justify">
           <p class="m-0">
@@ -899,13 +760,11 @@ nav.navbar[style*="--lk-gap:"] .navbar-nav{gap:var(--lk-gap);}
           <div style="margin-left:auto;margin-right:auto">
             <div>
               <p class="m-0">
-                <font size="-1">
-                  Immeuble SOC, Carefour Obili, Yaoundé
+                <font size="-1">Immeuble SOC, Carefour Obili, Yaoundé
                   <br>
                   Sec.Desk +237 243128267 | Exe.Desk +237 695394026
                   <br>
-                  info@techcefacos.org | techcefacosngo@yahoo.com
-                </font>
+                  info@techcefacos.org | techcefacosngo@yahoo.com</font>
               </p>
             </div>
           </div>
@@ -916,9 +775,7 @@ nav.navbar[style*="--lk-gap:"] .navbar-nav{gap:var(--lk-gap);}
     <div>
       <div>
         <h3 style="margin:0 0 15px 0;color:var(--primary)">
-          <font color="#ffffff">
-            United Kingdom
-          </font>
+          <font color="#ffffff">United Kingdom</font>
         </h3>
         <div align="justify">
           <p class="m-0">
@@ -927,13 +784,11 @@ nav.navbar[style*="--lk-gap:"] .navbar-nav{gap:var(--lk-gap);}
           <div>
             <div>
               <p class="m-0">
-                <font size="-1">
-                  Castle Meadows, Murrintown, Wales
+                <font size="-1">Castle Meadows, Murrintown, Wales
                   <br>
                   Sec.Desk: +44 07845511717 | ExeDesk +44 07595173498
                   <br>
-                  contact-uk@techcefacos.org | info@techcefacos.org
-                </font>
+                  contact-uk@techcefacos.org | info@techcefacos.org</font>
               </p>
             </div>
           </div>
@@ -944,9 +799,7 @@ nav.navbar[style*="--lk-gap:"] .navbar-nav{gap:var(--lk-gap);}
     <div>
       <div>
         <h3 style="margin:0 0 15px 0;color:var(--primary)">
-          <font color="#ffffff">
-            Nigeria
-          </font>
+          <font color="#ffffff">Nigeria</font>
         </h3>
         <div align="justify">
           <p class="m-0">
@@ -955,13 +808,11 @@ nav.navbar[style*="--lk-gap:"] .navbar-nav{gap:var(--lk-gap);}
           <div>
             <div>
               <p class="m-0">
-                <font size="-1">
-                  Area Command Junction, Jalingo - Taraba State, Nigeria
+                <font size="-1">Area Command Junction, Jalingo - Taraba State, Nigeria
                   <br>
                   Sec.Desk +234 7035129809 | Exe.Desk +234 9076589849
                   <br>
-                  contact-ng@techcefacos.org | info@techcefacos.org
-                </font>
+                  contact-ng@techcefacos.org | info@techcefacos.org</font>
               </p>
             </div>
           </div>
@@ -987,9 +838,7 @@ nav.navbar[style*="--lk-gap:"] .navbar-nav{gap:var(--lk-gap);}
         <p style="margin:0 0 0 0">
           Establishing internet centers in remote villages to provide youth access to the global digital economy.
           <br>
-          <a href="#contact">
-            Donate Now
-          </a>
+          <a href="#contact">Donate Now</a>
         </p>
       </div>
     </div>
@@ -1002,9 +851,7 @@ nav.navbar[style*="--lk-gap:"] .navbar-nav{gap:var(--lk-gap);}
         <p style="margin:0 0 0 0">
           A specialized bootcamp for displaced women in Gembu to learn e-commerce and digital marketing.
           <br>
-          <a href="#contact">
-            Sponsor a Seat
-          </a>
+          <a href="#contact">Sponsor a Seat</a>
         </p>
       </div>
     </div>
@@ -1017,9 +864,7 @@ nav.navbar[style*="--lk-gap:"] .navbar-nav{gap:var(--lk-gap);}
         <p style="margin:0 0 0 0">
           Help us host the world's most inclusive summit in the UK, bringing global leaders and grassroots innovators together.
           <br>
-          <a href="#contact">
-            Partner With Us
-          </a>
+          <a href="#contact">Partner With Us</a>
         </p>
       </div>
     </div>
@@ -1032,9 +877,7 @@ nav.navbar[style*="--lk-gap:"] .navbar-nav{gap:var(--lk-gap);}
         <p style="margin:0 0 0 0">
           Providing tools and global market access to refugee artisans to sell their unique creations.
           <br>
-          <a href="#contact">
-            Fund Tools
-          </a>
+          <a href="#contact">Fund Tools</a>
         </p>
       </div>
     </div>
@@ -1047,9 +890,7 @@ nav.navbar[style*="--lk-gap:"] .navbar-nav{gap:var(--lk-gap);}
         <p style="margin:0 0 0 0">
           Maintaining the digital infrastructure for our RECE Gembu educational platform for displaced children.
           <br>
-          <a href="#contact">
-            Support Education
-          </a>
+          <a href="#contact">Support Education</a>
         </p>
       </div>
     </div>
@@ -1062,9 +903,7 @@ nav.navbar[style*="--lk-gap:"] .navbar-nav{gap:var(--lk-gap);}
         <p style="margin:0 0 0 0">
           Funding our annual outreach for food, medicine, and joy for vulnerable families across our chapters.
           <br>
-          <a href="#contact">
-            Give Hope
-          </a>
+          <a href="#contact">Give Hope</a>
         </p>
       </div>
     </div>
@@ -1083,70 +922,53 @@ nav.navbar[style*="--lk-gap:"] .navbar-nav{gap:var(--lk-gap);}
           </div>
           <div>
             <p class="m-0">
-              <b>
-                Impact Highlights:
-              </b>
+              <b>Impact Highlights:</b>
             </p>
             <div align="justify">
               <ul style="margin:0 0 0 0;padding:0 0 0 0">
                 <li>
                   <i>
                     <font size="-1">
-                      <b>
-                        5,000+ Individuals Reached
+                      <b>5,000+ Individuals Reached
                       </b>
-                      - Through training programs, workshops, mentorship initiatives, and community outreach activities.
-                    </font>
+                      - Through training programs, workshops, mentorship initiatives, and community outreach activities.</font>
                   </i>
                 </li>
                 <li>
                   <i>
                     <font size="-1">
-                      <b>
-                        1,500+ Youth and Women Trained
-                      </b>
-                      - In digital literacy, ICT tools, entrepreneurship, and creative arts skills that support employment and self-reliance.
-                    </font>
+                      <b>1,500+ Youth and Women Trained</b>
+                      - In digital literacy, ICT tools, entrepreneurship, and creative arts skills that support employment and self-reliance.</font>
                   </i>
                 </li>
                 <li>
                   <i>
                     <font size="-1">
-                      <b>
-                        300+ Creative Talents Supported
-                      </b>
-                      - Through fine arts training, creative enterprise development, and cultural innovation initiatives.
-                    </font>
+                      <b>300+ Creative Talents Supported</b>
+                      - Through fine arts training, creative enterprise development, and cultural innovation initiatives.</font>
                   </i>
                 </li>
                 <li>
                   <i>
                     <font size="-1">
-                      <b>
-                        100+ Community Initiatives Supported
+                      <b>100+ Community Initiatives Supported
                       </b>
-                      - Including social enterprises, grassroots projects, and cooperative development initiatives.
-                    </font>
+                      - Including social enterprises, grassroots projects, and cooperative development initiatives.</font>
                   </i>
                 </li>
                 <li>
                   <i>
                     <font size="-1">
-                      <b>
-                        20+ Local and International Collaborations
-                      </b>
-                      - Partnerships with organizations, institutions, and global networks advancing inclusive development.
-                    </font>
+                      <b>20+ Local and International Collaborations</b>
+                      - Partnerships with organizations, institutions, and global networks advancing inclusive development.</font>
                   </i>
                 </li>
                 <li>
                   <i>
                     <font size="-1">
-                      <b>
-                        3 Countries Connected Through Programs
+                      <b>3 Countries Connected Through Programs
                       </b>
-                      - Cameroon (Headquarters), Nigeria, and the United Kingdom working together to expand empowerment initiatives and global partnerships.
-                    </font>
+                      - Cameroon (Headquarters), Nigeria, and the United Kingdom working together to expand empowerment initiatives and global partnerships.</font>
                   </i>
                 </li>
               </ul>
@@ -1299,9 +1121,7 @@ nav.navbar[style*="--lk-gap:"] .navbar-nav{gap:var(--lk-gap);}
     </div>
     <div style="text-align:left">
       <p class="m-0">
-        <b>
-          Partners
-        </b>
+        <b>Partners</b>
         <b>
           <br>
         </b>
@@ -1309,9 +1129,7 @@ nav.navbar[style*="--lk-gap:"] .navbar-nav{gap:var(--lk-gap);}
     </div>
     <div>
       <p class="m-0">
-        <b>
-          Accreditors
-        </b>
+        <b>Accreditors</b>
         <b>
           <br>
         </b>
@@ -1364,13 +1182,9 @@ nav.navbar[style*="--lk-gap:"] .navbar-nav{gap:var(--lk-gap);}
           Volunteer With Us
         </h3>
         <p align="left" style="margin:0 0 0 0">
-          <b>
-            CTA
+          <b>CTA
           </b>
-          - Share your skills, expertise, and time to support training programs, mentorship initiatives, research, and community development projects...
-          <a href="#contact">
-            Contact Us
-          </a>
+          - Share your skills, expertise, and time to support training programs, mentorship initiatives, research, and community development projects...<a href="#contact">Contact Us</a>
         </p>
       </div>
     </div>
@@ -1380,13 +1194,9 @@ nav.navbar[style*="--lk-gap:"] .navbar-nav{gap:var(--lk-gap);}
           Fund a Program
         </h3>
         <p align="justify" style="margin:0 0 0 0">
-          <b>
-            CTA
+          <b>CTA
           </b>
-          - Support one of our core initiatives in digital skills training, creative economy development, women empowerment, or community enterprise and help expand opportunities for underserved communities...
-          <a href="#contact">
-            Contact Us
-          </a>
+          - Support one of our core initiatives in digital skills training, creative economy development, women empowerment, or community enterprise and help expand opportunities for underserved communities...<a href="#contact">Contact Us</a>
         </p>
       </div>
     </div>
@@ -1396,13 +1206,9 @@ nav.navbar[style*="--lk-gap:"] .navbar-nav{gap:var(--lk-gap);}
           Co-Create an Initiative
         </h3>
         <p align="justify" style="margin:0 0 0 0">
-          <b>
-            CTA
+          <b>CTA
           </b>
-          - Partner with TechCeFaCos to design and implement innovative programs that address local challenges through technology, creativity, and entrepreneurship...
-          <a href="#contact">
-            Contact Us
-          </a>
+          - Partner with TechCeFaCos to design and implement innovative programs that address local challenges through technology, creativity, and entrepreneurship...<a href="#contact">Contact Us</a>
         </p>
       </div>
     </div>
@@ -1412,19 +1218,13 @@ nav.navbar[style*="--lk-gap:"] .navbar-nav{gap:var(--lk-gap);}
           Sponsor a Training or Event
         </h3>
         <p align="justify" style="margin:0 0 0 0">
-          <b>
-            CTA
+          <b>CTA
           </b>
           - Contribute to the success of capacity-building programs and international platforms such as the
           <a href="geisummit.html">
-            <b>
-              Global Empowerment &amp; Inclusion Summit
-            </b>
+            <b>Global Empowerment &amp; Inclusion Summit</b>
           </a>
-          , which connects local solutions with global impact...
-          <a href="#contact">
-            Contact Us
-          </a>
+          , which connects local solutions with global impact...<a href="#contact">Contact Us</a>
         </p>
       </div>
     </div>
@@ -1434,13 +1234,9 @@ nav.navbar[style*="--lk-gap:"] .navbar-nav{gap:var(--lk-gap);}
           Join Our Global Network
         </h3>
         <p align="justify" style="margin:0 0 0 0">
-          <b>
-            CTA
+          <b>CTA
           </b>
-          - Become part of a growing network of partners, collaborators, supporters, and friends committed to advancing inclusive development and innovation...
-          <a href="#contact">
-            Contact Us
-          </a>
+          - Become part of a growing network of partners, collaborators, supporters, and friends committed to advancing inclusive development and innovation...<a href="#contact">Contact Us</a>
         </p>
       </div>
     </div>
@@ -1450,13 +1246,9 @@ nav.navbar[style*="--lk-gap:"] .navbar-nav{gap:var(--lk-gap);}
           Internships
         </h3>
         <p align="justify" style="margin:0 0 0 0">
-          <b>
-            CTA
+          <b>CTA
           </b>
-          - Working to get firsthand experience in the development sector, which may include creating projects...
-          <a href="#contact">
-            Contact Us
-          </a>
+          - Working to get firsthand experience in the development sector, which may include creating projects...<a href="#contact">Contact Us</a>
         </p>
       </div>
     </div>
@@ -1530,49 +1322,37 @@ nav.navbar[style*="--lk-gap:"] .navbar-nav{gap:var(--lk-gap);}
       <div class="contact-info">
         <div style="margin-bottom: 20px;">
           <p class="m-0">
-            <strong>
-              TechCeFaCos CM (Head Office)
-            </strong>
+            <strong>TechCeFaCos CM (Head Office)</strong>
             <br>
-            <font size="-1">
-              Immeuble SOC, Carefour Obili, Yaoundé
+            <font size="-1">Immeuble SOC, Carefour Obili, Yaoundé
               <br>
               Tel.: +237 675 266 909 (Instance Messaging)
               <br>
               Sec.Desk +237 243128267 | Exe.Desk +237 695394026
               <br>
-              info@techcefacos.org | techcefacosngo@yahoo.com
-            </font>
+              info@techcefacos.org | techcefacosngo@yahoo.com</font>
           </p>
         </div>
         <div style="margin-bottom: 20px;">
           <p class="m-0">
-            <strong>
-              TechCeFaCos Group CIC UK
-            </strong>
+            <strong>TechCeFaCos Group CIC UK</strong>
             <br>
-            <font size="-1">
-              Castle Meadows, Murrintown, Wales
+            <font size="-1">Castle Meadows, Murrintown, Wales
               <br>
               Sec.Desk: +44 07845511717 | ExeDesk +44 07595173498
               <br>
-              contact-uk@techcefacos.org | info@techcefacos.org
-            </font>
+              contact-uk@techcefacos.org | info@techcefacos.org</font>
           </p>
         </div>
         <div style="margin-bottom: 20px;">
           <p class="m-0">
-            <strong>
-              TechCeFaCos NG
-            </strong>
+            <strong>TechCeFaCos NG</strong>
             <br>
-            <font size="-1">
-              Gembu, Taraba State, Nigeria
+            <font size="-1">Gembu, Taraba State, Nigeria
               <br>
               Sec.Desk +234 7035129809 | Exe.Desk +234 9076589849
               <br>
-              contact-ng@techcefacos.org | info@techcefacos.org
-            </font>
+              contact-ng@techcefacos.org | info@techcefacos.org</font>
           </p>
         </div>
       </div>
@@ -1582,18 +1362,12 @@ nav.navbar[style*="--lk-gap:"] .navbar-nav{gap:var(--lk-gap);}
     <div class="col-12 p-0">
       <footer class="footer text-center" style="padding:40px 20px 40px 20px;background-color:var(--primary);color:white">
         <p style="margin:0 0 0 0">
-          <b>
-            TechCeFaCos Cameroon
-          </b>
+          <b>TechCeFaCos Cameroon</b>
           <br>
-          <font size="-1">
-            Building Creative Futures
-          </font>
+          <font size="-1">Building Creative Futures</font>
           <br>
           <i>
-            <font size="-1">
-              "A leading Cameroon NGO with UN ECOSOC Consultative Status, driving social change since 2004"
-            </font>
+            <font size="-1">"A leading Cameroon NGO with UN ECOSOC Consultative Status, driving social change since 2004"</font>
           </i>
         </p>
         <p style="margin:0 0 0 0">
@@ -1603,33 +1377,26 @@ nav.navbar[style*="--lk-gap:"] .navbar-nav{gap:var(--lk-gap);}
     </div>
   </div>
 </div>
-</div>
+</div><!--sj-page-end-->
 <div class="container-fluid p-0 sj-fullbleed">
   <div class="row g-0" data-theme-zone="footer">
     <div class="col-12 p-0">
-      <footer class="py-3 bg-dark text-white mt-auto">
-        <div class="sj-row sj-row-main py-2">
+      <footer data-hb="footer" class="py-3 bg-dark text-white mt-auto">
+        <div data-hb="row-main" class="sj-row sj-row-main py-2">
           <div class="container">
             <div class="row g-3 align-items-center">
               <div class="sj-col col-12 col-md-4 d-flex flex-column gap-2 align-items-center align-items-md-start text-center text-md-start">
-                <a class="d-flex align-items-center gap-2 text-decoration-none text-reset fw-bold" href="./">
+                <a data-hb="logo" class="d-flex align-items-center gap-2 text-decoration-none text-reset fw-bold" href="./">
                   TechCeFaCos Cameroon
                 </a>
               </div>
               <div class="sj-col col-12 col-md-4 d-flex flex-column gap-2 align-items-center align-items-md-start text-center text-md-start">
               </div>
               <div class="sj-col col-12 col-md-4 d-flex flex-column gap-2 align-items-center align-items-md-end text-center text-md-end">
-              </div>
-            </div>
-          </div>
-        </div>
-        <div class="sj-row sj-row-bottom py-2" style="border-top:1px solid rgba(128,128,128,.3)">
-          <div class="container">
-            <div class="row g-3 align-items-center">
-              <div class="sj-col col-12 col-md-12 d-flex flex-wrap align-items-center gap-3 justify-content-center justify-content-md-center text-center text-md-center">
-                <span class="text-white-50 small">
-                  © 2026 TechCeFaCos Cameroon. All rights reserved.
-                </span>
+                <div data-hb="socials" data-sl-label-devices="none" data-sl-dark="true">
+                  <div class="sl-links">
+                  </div>
+                </div>
               </div>
             </div>
           </div>
@@ -1642,15 +1409,16 @@ nav.navbar[style*="--lk-gap:"] .navbar-nav{gap:var(--lk-gap);}
 <script>(function(){
   var d=document,root=d.documentElement;
   function hdr(){var h=0;[].forEach.call(d.querySelectorAll('.navbar,header,nav'),function(e){var s=getComputedStyle(e);if((s.position==='fixed'||s.position==='sticky')&&e.getBoundingClientRect().top<=1&&e.offsetHeight<innerHeight/2)h=Math.max(h,e.offsetHeight);});return h;}
+  function dec(s){try{return decodeURIComponent(s);}catch(e){return s;}}
   function here(u){return u.pathname.replace(/\/index\.html$/,'/').replace(/\.html$/,'').replace(/\/$/,'');}
   function setHdr(){root.style.setProperty('--sj-hdr',hdr()+'px');}
   setHdr();addEventListener('resize',setHdr);
-  if(location.hash.length>1){var t0=d.getElementById(decodeURIComponent(location.hash.slice(1)));if(t0)t0.scrollIntoView();}
+  if(location.hash.length>1){var t0=d.getElementById(dec(location.hash.slice(1)));if(t0)t0.scrollIntoView();}
   var cur=here(location),items=[];
   [].forEach.call(d.querySelectorAll('.navbar a[href*="#"],header a[href*="#"],nav a[href*="#"]'),function(a){
     var u;try{u=new URL(a.getAttribute('href'),location.href);}catch(e){return;}
-    if(u.hash.length<2||here(u)!==cur)return;
-    var t=d.getElementById(decodeURIComponent(u.hash.slice(1)));
+    if(u.hash.length<2||u.origin!==location.origin||here(u)!==cur)return;
+    var t=d.getElementById(dec(u.hash.slice(1)));
     if(t){a.setAttribute('data-sj-spy','');items.push({a:a,t:t});}
   });
   if(!items.length)return;
@@ -1666,6 +1434,7 @@ nav.navbar[style*="--lk-gap:"] .navbar-nav{gap:var(--lk-gap);}
   addEventListener('scroll',ask,{passive:true});addEventListener('resize',ask);mark();
 })();</script>
 <script>if('serviceWorker'in navigator)navigator.serviceWorker.register('./sw.js');</script>
+<script src="./assets/edit-pill.js?v=89ffad13" defer></script>
 <script id="sj-speed" src="./assets/prefetch.js?v=e6e319ef" data-prefetch="hover" defer></script>
 </body>
 </html>

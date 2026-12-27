@@ -1,0 +1,37 @@
+{
+  "title": "Site — Admin",
+  "firebase": {
+    "apiKey": "AIzaSyBGlNdNf-qpGyfUwvLzC1maeA0BnFjXj_Q",
+    "authDomain": "sjadmsiteaafoxh.firebaseapp.com",
+    "projectId": "sjadmsiteaafoxh",
+    "storageBucket": "sjadmsiteaafoxh.firebasestorage.app",
+    "messagingSenderId": "1097094234587",
+    "appId": "1:1097094234587:web:4537476926c849242de7fe"
+  },
+  "logo": "",
+  "theme": {
+    "accent": "#6366f1",
+    "headerBg": "#f8fafc",
+    "headerText": "#0f172a"
+  },
+  "plugins": [
+    {
+      "id": "contact",
+      "title": "Contact",
+      "webAppUrl": "https://script.google.com/macros/s/AKfycbyzvn24ODjyEYtXIjamJ43iEtcoxR9EiMNWjZwmletN44Z00wt-ASTX9SPL1zwWpMgv/exec",
+      "turnstileSiteKey": ""
+    }
+  ],
+  "builder": "https://builder.sitastic.com/",
+  "edit": {
+    "builder": "https://builder.sitastic.com/",
+    "siteId": "b763996b-20eb-4680-a8cc-10840911277c",
+    "script": "https://script.google.com/macros/s/AKfycbwcTuR3dlEmgrmaBrAIGJ9_31WfHF2RDexvtNJxXWvfJIxjeOJMHpT0eSDp_m3hZ1_gyg/exec",
+    "name": "TechCeFaCos Cameroon",
+    "domain": "www.techcefacos.org"
+  },
+  "team": [
+    "e07658147cefc6403145f7c7",
+    "bf5cdd28b1de264487ca107a"
+  ]
+}

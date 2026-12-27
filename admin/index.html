@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.gstatic.com https://apis.google.com https://accounts.google.com https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://script.google.com https://script.googleusercontent.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self' data:; media-src 'self' data: https:; connect-src 'self' https://www.gstatic.com https://apis.google.com https://accounts.google.com https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://script.google.com https://script.googleusercontent.com; frame-src 'self' https:; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'self' https://www.techcefacos.org; form-action 'self' https://formspree.io https:">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<script>if(!/\/$|\.html$/.test(location.pathname))location.replace(location.pathname+'/'+location.search+location.hash);</script>
+<title>Site — Admin</title>
+<link href="../assets/vendor/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="../assets/vendor/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+<link rel="stylesheet" href="../assets/admin-app-a4442406/plugins/admin/admin.css">
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+</head>
+<body class="adm">
+<div id="app"></div>
+<script>var _sjAdminHosts=['https://www.gstatic.com','https://apis.google.com','https://accounts.google.com','https://identitytoolkit.googleapis.com','https://securetoken.googleapis.com','https://script.google.com','https://script.googleusercontent.com'];</script>
+<script type="module">
+const app = document.getElementById('app');
+try {
+    const base = '../assets/admin-app-a4442406/plugins/admin/';
+    const { mountAdminShell } = await import(base + 'shell.js');
+    const { firebaseAuth } = await import(base + 'auth-firebase.js');
+    const config = await (await fetch('admin-config.json', { cache: 'no-store' })).json();
+    mountAdminShell(app, config, firebaseAuth(config.firebase));
+} catch (e) {
+    app.textContent = 'This admin page is not set up yet: ' + (e.message || e);
+}
+</script>
+</body>
+</html>

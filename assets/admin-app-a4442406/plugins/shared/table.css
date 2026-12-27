@@ -1,0 +1,13 @@
+/* The one table style of the plugin admins (table.js, TABLES.md). */
+.sjt-box{border:1px solid #dbe1ea;border-radius:12px;overflow-x:auto;background:#fff;margin-bottom:12px}
+.table.sjt{margin:0;--bs-table-bg:transparent;font-size:.9rem}
+.table.sjt>thead>tr>th{background:#eef2f8;color:#334155;border-bottom:2px solid #d5dce8;padding:0;vertical-align:bottom}
+.sjt-sort{display:flex;align-items:flex-end;gap:5px;width:100%;padding:10px;background:none;border:0;font:inherit;font-size:.8rem;font-weight:700;color:inherit;text-align:start;cursor:pointer}
+.sjt-sort:hover,.sjt-sort:focus-visible{background:#e2e8f3;color:#0f172a}
+.sjt-arrow{font-size:.7rem;opacity:.35;flex:none}
+.sjt th[aria-sort="ascending"] .sjt-arrow,.sjt th[aria-sort="descending"] .sjt-arrow{opacity:1;color:#2563eb}
+.table.sjt>tbody>tr>td{padding:10px;border-bottom:1px solid #edf0f5}
+.table.sjt>tbody>tr:last-child>td{border-bottom:0}
+.table.sjt>tbody>tr:nth-child(even)>td{background:#f8fafc}
+.table.sjt>tbody>tr:hover>td{background:#eff5ff}
+@media print{.sjt-box{overflow:visible}.sjt-arrow{display:none}.table.sjt>thead>tr>th,.table.sjt>tbody>tr>td{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
