@@ -135,7 +135,7 @@ body{background-color:var(--tc-body-bg);color:var(--tc-body-text);}
 h1:not(.dropdown-header),h2:not(.dropdown-header),h3:not(.dropdown-header),h4:not(.dropdown-header),h5:not(.dropdown-header),h6:not(.dropdown-header){color:var(--tc-heading-text);}
 .sjb-preview :is(h1,h2,h3,h4,h5,h6):not(.dropdown-header){color:inherit;}
 [data-bs-theme="dark"] :is(h1,h2,h3,h4,h5,h6){color:var(--bs-heading-color);}
-a:not(.btn):not(.nav-link.active){color:var(--tc-primary);}
+a:not(.btn):not(.nav-link.active):not(.list-group-item.active):not(.dropdown-item.active){color:var(--tc-primary);}
 .btn-primary{--bs-btn-bg:var(--tc-primary);--bs-btn-border-color:var(--tc-primary);--bs-btn-color:#000000;--bs-btn-hover-bg:var(--tc-primary);--bs-btn-hover-color:#000000;--bs-btn-active-color:#000000;}.btn-outline-primary{--bs-btn-color:var(--tc-primary);--bs-btn-border-color:var(--tc-primary);}
 .text-muted:not([style^="color"]):not([style*=" color"]):not([style*=";color"]),.text-secondary:not([style^="color"]):not([style*=" color"]):not([style*=";color"]){color:var(--tc-muted)!important;}
 [data-bs-theme="dark"] .text-muted:not([style^="color"]):not([style*=" color"]):not([style*=";color"]),[data-bs-theme="dark"] .text-secondary:not([style^="color"]):not([style*=" color"]):not([style*=";color"]){color:var(--bs-secondary-color)!important;}
@@ -162,7 +162,7 @@ nav.navbar[style*="--lk-tt:"] .nav-link{text-transform:var(--lk-tt);}
 nav.navbar[style*="--lk-py:"] .nav-link{padding:var(--lk-py) var(--lk-px);}
 nav.navbar[style*="--lk-r:"] .nav-link{border-radius:var(--lk-r);}
 nav.navbar[style*="--lk-gap:"] .navbar-nav{gap:var(--lk-gap);}
-[id]{scroll-margin-top:calc(var(--sj-hdr,0px) + 16px)}a[data-sj-spy].active{font-weight:600;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.4em}</style>
+[id]{scroll-margin-top:calc(var(--sj-hdr,0px) + 16px)}[id^="spy-anchors-"]>a.active{background:var(--bs-primary,#0d6efd);color:var(--bs-white,#fff)!important;font-weight:600}a[data-sj-spy].active{font-weight:600;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.4em}</style>
   <style>@media (prefers-reduced-motion: reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;animation-delay:0s!important;transition-duration:.01ms!important;scroll-behavior:auto!important}.tpl-fade{opacity:1!important;transform:none!important}}</style><noscript><style>.tpl-fade{opacity:1!important;transform:none!important}</style></noscript>
   <link rel="manifest" href="./site.webmanifest">
   <meta name="theme-color" content="#111827">
@@ -1393,10 +1393,6 @@ nav.navbar[style*="--lk-gap:"] .navbar-nav{gap:var(--lk-gap);}
               <div class="sj-col col-12 col-md-4 d-flex flex-column gap-2 align-items-center align-items-md-start text-center text-md-start">
               </div>
               <div class="sj-col col-12 col-md-4 d-flex flex-column gap-2 align-items-center align-items-md-end text-center text-md-end">
-                <div data-hb="socials" data-sl-label-devices="none" data-sl-dark="true">
-                  <div class="sl-links">
-                  </div>
-                </div>
               </div>
             </div>
           </div>
